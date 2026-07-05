@@ -6,9 +6,10 @@ import path from 'path'
 export default defineConfig({
   plugins: [react()],
   server: {
-    port: 3000,
+    port: 3001,
     open: true,
-    host: true
+    host: true,
+    allowedHosts: true
   },
   build: {
     outDir: 'dist',

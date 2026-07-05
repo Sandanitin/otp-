@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: 'class',
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
@@ -7,22 +8,26 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: {
-          50: '#f3faf6',
-          100: '#e6f6ee',
-          200: '#c3ecd7',
-          300: '#8fddb7',
-          400: '#5dcb97',
-          500: '#3bb273',
-          600: '#2e8c59',
-          700: '#256b45',
-          800: '#1b4b31',
-          900: '#13341f',
+        navy: {
+          DEFAULT: '#0a0f1e',
+          mid: '#0d1526',
+          light: '#111d35',
         },
+        gold: {
+          DEFAULT: '#c8a96e',
+          light: '#e2c98a',
+          dim: '#a8894e',
+        },
+      },
+      fontFamily: {
+        serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      transitionDuration: {
+        400: '400ms',
       },
     },
   },
-  plugins: [
-    require('@tailwindcss/forms'),
-  ],
-} 
+  plugins: [],
+}
+
