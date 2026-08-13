@@ -7,8 +7,9 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3001,
-    open: true,
-    host: true,
+    strictPort: true,
+    open: false,
+    host: '0.0.0.0',
     allowedHosts: true
   },
   build: {

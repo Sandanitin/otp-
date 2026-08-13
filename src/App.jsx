@@ -4,7 +4,6 @@ import Navbar from './components/Navbar';
 import HeroSlider from './components/HeroSlider';
 import HomePage from './components/HomePage';
 import ApproachPage from './components/ApproachPage';
-import ServicesPage from './components/ServicesPage';
 import TeamPage from './components/TeamPage';
 import TransparencyPage from './components/TransparencyPage';
 import ContactPage from './components/ContactPage';
@@ -13,7 +12,7 @@ import Footer from './components/Footer';
 
 function PageWrapper({ children }) {
   return (
-    <div className="animate-fade-in min-h-screen pt-20 relative z-10">
+    <div className="animate-fade-in min-h-screen relative z-10">
       {children}
     </div>
   );
@@ -62,12 +61,6 @@ export default function App() {
         return (
           <PageWrapper>
             <ApproachPage onApply={() => handleTabChange('apply')} />
-          </PageWrapper>
-        );
-      case 'services':
-        return (
-          <PageWrapper>
-            <ServicesPage onApply={() => handleTabChange('apply')} />
           </PageWrapper>
         );
       case 'team':

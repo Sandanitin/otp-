@@ -196,17 +196,16 @@ export default function ApplicationForm() {
       {/* Header */}
       <div className="text-center mb-12 animate-fade-up">
         <span className="section-label">Application Form</span>
-        <h2 className="mt-4 text-[36px] md:text-[44px] font-['DM_Serif_Display'] text-slate-950 dark:text-white">
-          OPT Guide – <span className="gradient-text">Apply Now</span>
+        <h2 className="mt-4 text-[32px] md:text-[44px] font-['DM_Serif_Display'] text-slate-950 dark:text-white">
+          OPT Guide – <span className="gradient-text">Application Form</span>
         </h2>
         <div className="gold-divider max-w-xs mx-auto my-5" />
-        <p className="text-[14px] text-slate-800 dark:text-slate-200 max-w-md mx-auto leading-relaxed">
-          For candidates currently in the United States only. All applications are reviewed manually.
-          Approved candidates will receive a calendar link and payment instructions via email.
+        <p className="text-[15px] font-medium text-[#ff8540] mb-2">
+          For candidates currently in the United States only
         </p>
-        <div className="mt-4 inline-block px-4 py-2 rounded-lg bg-[rgba(200,169,110,0.08)] border border-[rgba(200,169,110,0.15)] text-[12px] text-[#c8a96e]">
-          ⚠️ Submission does not guarantee approval
-        </div>
+        <p className="text-[14px] text-slate-800 dark:text-slate-200 max-w-lg mx-auto leading-relaxed">
+          OPT Guide works exclusively with international students and early-career professionals who are physically present in the U.S. and navigating OPT or early-career transitions in the U.S. job market.
+        </p>
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-6 animate-fade-up delay-100">

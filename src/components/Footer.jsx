@@ -2,9 +2,8 @@ export default function Footer({ setActiveTab }) {
   const links = [
     { id: 'home', label: 'Home' },
     { id: 'approach', label: 'Our Approach' },
-    { id: 'services', label: 'Services' },
     { id: 'team', label: 'Team' },
-    { id: 'transparency', label: 'Transparency' },
+    { id: 'transparency', label: 'Transparency & Disclaimer' },
     { id: 'contact', label: 'Contact' },
   ];
 

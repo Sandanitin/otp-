@@ -81,9 +81,9 @@ export default function HeroSlider({ onApply }) {
         />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 lg:py-32 flex flex-col lg:flex-row lg:items-center gap-16 w-full">
-        {/* Left – Main content */}
-        <div className="flex-1">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 lg:py-32 flex flex-col justify-center w-full">
+        {/* Main content */}
+        <div className="max-w-3xl">
           {/* Tag */}
           <div
             key={`tag-${current}`}
@@ -114,10 +114,8 @@ export default function HeroSlider({ onApply }) {
           {/* Subtext */}
           <p
             key={`sub-${current}`}
-            className={`mt-6 text-[17px] text-[#9ba3b2] max-w-lg leading-relaxed transition-all duration-500 delay-100 ${
-              animating ? 'opacity-0 translate-y-2' : 'opacity-100 translate-y-0'
-            }`}
-            style={{ textShadow: '0 2px 8px rgba(0, 0, 0, 0.95)' }}
+            className="mt-6 text-[15px] sm:text-[17px] text-slate-200 dark:text-slate-300 font-normal max-w-xl leading-relaxed"
+            style={{ textShadow: '0 2px 10px rgba(0, 0, 0, 0.95)' }}
           >
             {slide.subtext}
           </p>
@@ -149,65 +147,6 @@ export default function HeroSlider({ onApply }) {
               </svg>
               Instagram
             </a>
-          </div>
-        </div>
-
-        {/* Right – Slide indicators & stat card */}
-        <div className="lg:w-80 flex flex-col gap-6">
-          {/* 3D Flip stats card */}
-          <div className="flip-card-container h-[245px] w-full relative z-20">
-            <div className="flip-card-inner">
-              {/* Front Face */}
-              <div className="flip-card-front glass-card p-6 flex flex-col justify-between">
-                <div className="text-[11px] font-semibold tracking-[0.15em] uppercase text-[#ff8540] mb-2">
-                  Application Process
-                </div>
-                <div className="flex-1 flex flex-col justify-between">
-                  {[
-                    { step: '01', label: 'Submit Application' },
-                    { step: '02', label: 'Manual Review' },
-                    { step: '03', label: 'Approval & Scheduling' },
-                    { step: '04', label: 'Paid Session' },
-                  ].map((item, i) => (
-                    <div key={i} className="flex items-center gap-3 py-2 border-b border-[rgba(255,133,64,0.08)] last:border-0">
-                      <span className="text-[11px] font-bold text-[#ff8540]/60 w-6">{item.step}</span>
-                      <span className="text-[13px] text-slate-800 dark:text-slate-200">{item.label}</span>
-                      <div className="ml-auto w-1.5 h-1.5 rounded-full bg-[#ff8540]/30" />
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Back Face with Image */}
-              <div className="flip-card-back glass-card overflow-hidden p-2">
-                <img 
-                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=400&h=400&q=80" 
-                  alt="Application Process Back Image" 
-                  className="w-full h-full object-cover rounded-xl"
-                />
-              </div>
-            </div>
-          </div>
-
-          {/* 3D Flip Disclaimer card */}
-          <div className="flip-card-container h-[96px] w-full relative z-20">
-            <div className="flip-card-inner">
-              {/* Front Face */}
-              <div className="flip-card-front glass-card p-4 bg-white/70 dark:bg-white/2 border border-[rgba(255,133,64,0.12)] flex items-center justify-center">
-                <p className="text-[11px] text-slate-800 dark:text-slate-200 leading-relaxed">
-                  ⚠️ OPT Guide provides advisory guidance only. No job placement, sponsorship guarantees, or legal advice.
-                </p>
-              </div>
-
-              {/* Back Face with Image */}
-              <div className="flip-card-back glass-card overflow-hidden p-1">
-                <img 
-                  src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&h=200&q=80" 
-                  alt="Disclaimer Back Image" 
-                  className="w-full h-full object-cover rounded-xl"
-                />
-              </div>
-            </div>
           </div>
         </div>
       </div>

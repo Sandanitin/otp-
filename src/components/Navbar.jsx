@@ -3,9 +3,8 @@ import { useState, useEffect } from 'react';
 const navItems = [
   { id: 'home', label: 'Home' },
   { id: 'approach', label: 'Our Approach' },
-  { id: 'services', label: 'Services' },
   { id: 'team', label: 'Team' },
-  { id: 'transparency', label: 'Transparency' },
+  { id: 'transparency', label: 'Transparency & Disclaimer' },
   { id: 'contact', label: 'Contact' },
   { id: 'apply', label: 'Apply Now' },
 ];
@@ -22,10 +21,10 @@ export default function Navbar({ activeTab, setActiveTab, theme, toggleTheme }) 
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+      className={`sticky top-0 z-50 transition-all duration-500 ${
         scrolled
-          ? 'py-3 bg-white/95 dark:bg-[#0a0f1e]/95 backdrop-blur-xl border-b border-slate-200 dark:border-[rgba(255,133,64,0.12)] shadow-[0_4px_40px_rgba(0,0,0,0.04)] dark:shadow-[0_4px_40px_rgba(0,0,0,0.4)]'
-          : 'py-5 bg-transparent'
+          ? 'py-3 bg-white/95 dark:bg-[#0a0f1e]/95 backdrop-blur-xl border-b border-slate-200 dark:border-[rgba(255,133,64,0.12)] shadow-[0_4px_40px_rgba(0,0,0,0.08)] dark:shadow-[0_4px_40px_rgba(0,0,0,0.4)]'
+          : 'py-5 bg-white/80 dark:bg-[#0a0f1e]/80 backdrop-blur-md border-b border-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
@@ -37,7 +36,7 @@ export default function Navbar({ activeTab, setActiveTab, theme, toggleTheme }) 
           <img
             src="/logo.png"
             alt="OPT Guide Logo"
-            className="h-12 w-auto object-contain rounded-lg shadow-[0_0_20px_rgba(255,133,64,0.15)]"
+            className="h-10 sm:h-12 w-auto object-contain"
           />
         </button>
 
