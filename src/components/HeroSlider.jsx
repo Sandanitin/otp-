@@ -81,9 +81,9 @@ export default function HeroSlider({ onApply }) {
         />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 lg:py-32 flex flex-col justify-center w-full">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 lg:py-32 flex flex-col lg:flex-row lg:items-center justify-between gap-12 w-full">
         {/* Main content */}
-        <div className="max-w-3xl">
+        <div className="max-w-3xl flex-1">
           {/* Tag */}
           <div
             key={`tag-${current}`}
@@ -120,11 +120,8 @@ export default function HeroSlider({ onApply }) {
             {slide.subtext}
           </p>
 
-          {/* CTAs */}
-          <div className="mt-10 flex flex-wrap items-center gap-4">
-            <button onClick={onApply} className="btn-primary">
-              Apply Now
-            </button>
+          {/* Social Links */}
+          <div className="mt-8 flex items-center gap-6">
             <a
               href="https://www.linkedin.com/company/opt-guide1/"
               target="_blank"
@@ -148,6 +145,32 @@ export default function HeroSlider({ onApply }) {
               Instagram
             </a>
           </div>
+        </div>
+
+        {/* Right side Apply Now CTA Button (Desktop right-aligned, mobile centered) */}
+        <div className="flex justify-center lg:justify-end items-center flex-shrink-0 mt-6 lg:mt-0 lg:mr-4">
+          <button
+            onClick={onApply}
+            aria-label="Apply Now"
+            className="group relative inline-flex items-center justify-between gap-3 w-[220px] sm:w-[240px] lg:w-[270px] h-[58px] sm:h-[64px] lg:h-[68px] px-6 rounded-full bg-[#0d1526]/85 backdrop-blur-xl border border-[#ff8540]/60 hover:border-[#ff8540] text-white font-bold tracking-wider uppercase text-[13px] sm:text-[14px] shadow-[0_8px_32px_rgba(255,133,64,0.2)] hover:shadow-[0_12px_40px_rgba(255,133,64,0.35)] transition-all duration-300 transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-[#ff8540] focus:ring-offset-2 focus:ring-offset-[#0a0f1e]"
+          >
+            {/* Left paper plane icon */}
+            <div className="w-8 h-8 rounded-full bg-[#ff8540]/15 flex items-center justify-center text-[#ff8540] group-hover:scale-110 transition-transform duration-300">
+              <svg className="w-4 h-4 transform -rotate-45" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+            </div>
+
+            {/* Label */}
+            <span className="flex-1 text-center font-extrabold tracking-widest text-[#f0ede8] group-hover:text-white transition-colors duration-200">
+              APPLY NOW
+            </span>
+
+            {/* Right arrow icon */}
+            <svg className="w-5 h-5 text-[#ff8540] group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </button>
         </div>
       </div>
 
